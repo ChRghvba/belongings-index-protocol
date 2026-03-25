@@ -1,0 +1,1 @@
+# belongings-index-protocol
